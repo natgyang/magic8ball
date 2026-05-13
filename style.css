@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f5f0ff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, serif;
+  padding: 2rem 1rem;
+}
+
+main {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+h1 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 500;
+  color: #4a1fa8;
+  letter-spacing: 0.04em;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 12px;
+  color: #9b7fd4;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+input[type="text"] {
+  width: 100%;
+  background: #fff;
+  border: 1.5px solid #c4a8f5;
+  border-radius: 8px;
+  color: #3a1a7a;
+  font-size: 14px;
+  padding: 10px 14px;
+  font-family: Georgia, serif;
+  outline: none;
+}
+
+input[type="text"]::placeholder {
+  color: #c4a8f5;
+}
+
+.ball-wrap {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.ball {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: #111;
+  border: 4px solid #333;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.ball:active {
+  transform: scale(0.96);
+}
+
+.ball-inner {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #1a1a2e;
+  border: 2px solid #a78bfa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ball-num {
+  font-size: 28px;
+  font-weight: 500;
+  color: #ede9fe;
+  font-family: monospace;
+}
+
+.ball-label {
+  font-size: 10px;
+  color: #c4b5fd;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.answer-box {
+  background: #fff;
+  border: 1.5px solid #c4a8f5;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.answer-text {
+  font-size: 17px;
+  color: #5b21b6;
+  font-style: italic;
+}
+
+button {
+  width: 100%;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 14px;
+  font-family: Georgia, serif;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.75;
+}
+
+.center {
+  text-align: center;
+}
+
+.lua-badge {
+  display: inline-block;
+  background: #ede9fe;
+  border: 1px solid #c4a8f5;
+  border-radius: 99px;
+  padding: 3px 12px;
+  font-size: 11px;
+  color: #7c3aed;
+  font-family: monospace;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px) rotate(-5deg); }
+  40% { transform: translateX(8px) rotate(5deg); }
+  60% { transform: translateX(-6px) rotate(-3deg); }
+  80% { transform: translateX(6px) rotate(3deg); }
+}
+
+.shaking {
+  animation: shake 0.5s ease;
+}

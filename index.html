@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magic 8 Ball</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Magic 8 Ball</h1>
+    <p class="subtitle">Written in Lua</p>
+
+    <input type="text" id="question" placeholder="Ask your question..." />
+
+    <div class="ball-wrap">
+      <div class="ball" id="ball" onclick="shake()">
+        <div class="ball-inner">
+          <div class="ball-num" id="num">8</div>
+          <div class="ball-label">ask me</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="answer-box">
+      <div class="answer-text" id="answer">Click the ball to reveal your destiny...</div>
+    </div>
+
+    <button onclick="shake()">Shake the ball ✨</button>
+
+    <div class="center">
+      <span class="lua-badge">magic8ball.lua</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
